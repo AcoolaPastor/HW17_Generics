@@ -28,7 +28,10 @@ namespace HW17_Generics
             Console.WriteLine("Введите ID пользователя:");
             T numberID = (T)Convert.ChangeType(Console.ReadLine(), typeof(T));
             this.NumberID = numberID;
-            Console.WriteLine("Введите балланс счета: ");
+            Console.WriteLine("Введите ФИО пользователя:");
+            string name = Console.ReadLine();
+            this.Name = name;
+            Console.WriteLine("Введите баланс счета: ");
             double balance = Convert.ToDouble(Console.ReadLine());
             this.Balance = balance;
         }
@@ -40,7 +43,8 @@ namespace HW17_Generics
             if (pass == password)
             {
                 Console.WriteLine($"Номер счета: {NumberID}");
-                Console.WriteLine($"Текущий балланс: {Balance:F2} руб.");
+                Console.WriteLine($"Имя владельца: {Name}");
+                Console.WriteLine($"Текущий баланс: {Balance:F2} руб.");
             }
             else
                 Console.WriteLine("Неправильно введен пароль!");
